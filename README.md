@@ -7,6 +7,8 @@
   - To reorder, move rows up or down. To add a section, copy a "## ..." heading with its table.
   - The Download badge updates itself from the repo's latest release; nothing to edit when you release.
     Badge pattern: [![](https://img.shields.io/github/v/release/VoxFlow/REPO?label=&style=flat-square)](https://github.com/VoxFlow/REPO/releases/latest)
+  - A repo whose only release is a pre-release: add &include_prereleases after "?" in the badge and link to /releases
+    (not /releases/latest), as the Dino Cap 2 row does.
   - Private repos show a 404 to visitors: list them only once they are public.
 -->
 
@@ -19,7 +21,7 @@
 | [**House of Mice**](https://github.com/VoxFlow/house-of-mice-axmol-port) | Outfit7 / Delusion Studio, ported to Axmol C++ | Windows · Android | [![](https://img.shields.io/github/v/release/VoxFlow/house-of-mice-axmol-port?label=&style=flat-square)](https://github.com/VoxFlow/house-of-mice-axmol-port/releases/latest) |
 | [**Monster Blade**](https://github.com/VoxFlow/monster-blade-unity6-port) | Android 1.3.3 client in Unity 6, with an offline server | Windows | [![](https://img.shields.io/github/v/release/VoxFlow/monster-blade-unity6-port?label=&style=flat-square)](https://github.com/VoxFlow/monster-blade-unity6-port/releases/latest) |
 | [**Dino Cap**](https://github.com/VoxFlow/dino-cap-unity-pc-android-port) | Triniti, iOS 1.9.8, rebuilt in Unity | Windows · Android | [![](https://img.shields.io/github/v/release/VoxFlow/dino-cap-unity-pc-android-port?label=&style=flat-square)](https://github.com/VoxFlow/dino-cap-unity-pc-android-port/releases/latest) |
-| [**Dino Cap 2**](https://github.com/VoxFlow/dino-cap-2-unity-pc-android-port) | Triniti, iOS 1.3, rebuilt in Unity | Windows · Android | in progress |
+| [**Dino Cap 2**](https://github.com/VoxFlow/dino-cap-2-unity-pc-android-port) | Triniti, iOS 1.3, rebuilt in Unity | Windows · Android | [![](https://img.shields.io/github/v/release/VoxFlow/dino-cap-2-unity-pc-android-port?include_prereleases&label=&style=flat-square)](https://github.com/VoxFlow/dino-cap-2-unity-pc-android-port/releases) |
 
 ## Game mods and tools
 
