@@ -17,6 +17,7 @@
 | Game | Port | Platforms | Download |
 |---|---|---|---|
 | [**Dragon Slayer**](https://github.com/VoxFlow/dragon-slayer-port) | Glu, 2012, ported to Unity 6 | Windows · Android | [![](https://img.shields.io/github/v/release/VoxFlow/dragon-slayer-port?label=&style=flat-square)](https://github.com/VoxFlow/dragon-slayer-port/releases/latest) |
+| [**Eternity Warriors 2**](https://github.com/VoxFlow/eternity-warriors-2-port) | Glu, Android 4.3.1, ported to Unity 6 | Windows · Android | [![](https://img.shields.io/github/v/release/VoxFlow/eternity-warriors-2-port?label=&style=flat-square)](https://github.com/VoxFlow/eternity-warriors-2-port/releases/latest) |
 | [**Grabatron**](https://github.com/VoxFlow/grabatron-port) | FGOL, 2012, modern build | Windows · Android | [![](https://img.shields.io/github/v/release/VoxFlow/grabatron-port?label=&style=flat-square)](https://github.com/VoxFlow/grabatron-port/releases/latest) |
 | [**House of Mice**](https://github.com/VoxFlow/house-of-mice-axmol-port) | Outfit7 / Delusion Studio, ported to Axmol C++ | Windows · Android | [![](https://img.shields.io/github/v/release/VoxFlow/house-of-mice-axmol-port?label=&style=flat-square)](https://github.com/VoxFlow/house-of-mice-axmol-port/releases/latest) |
 | [**Monster Blade**](https://github.com/VoxFlow/monster-blade-unity6-port) | Android 1.3.3 client in Unity 6, with an offline server | Windows | [![](https://img.shields.io/github/v/release/VoxFlow/monster-blade-unity6-port?label=&style=flat-square)](https://github.com/VoxFlow/monster-blade-unity6-port/releases/latest) |
